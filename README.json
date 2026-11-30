@@ -19,7 +19,7 @@
             "open_issues": 58,
             "owner": "vulhub",
             "repo": "vulhub",
-            "stars": 21540,
+            "stars": 21543,
             "topics": [
               "docker",
               "docker-compose",
@@ -73,7 +73,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5967,
+            "stars": 5969,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -114,7 +114,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3804,
+            "stars": 3806,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -427,7 +427,7 @@
             "open_issues": 17,
             "owner": "dineshshetty",
             "repo": "Android-InsecureBankv2",
-            "stars": 1491,
+            "stars": 1492,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -698,7 +698,7 @@
             "open_issues": 1,
             "owner": "jaiswalakshansh",
             "repo": "Vuldroid",
-            "stars": 68,
+            "stars": 69,
             "topics": [
               "android-application",
               "android-security",
@@ -799,11 +799,11 @@
             "id": 24233689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:27:40Z",
+            "last_commit": "2026-11-30T12:41:35Z",
             "open_issues": 4,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14577,
+            "stars": 14589,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -839,7 +839,7 @@
             "open_issues": 5,
             "owner": "digininja",
             "repo": "DVWA",
-            "stars": 14106,
+            "stars": 14110,
             "topics": [
               "dvwa",
               "hacking",
@@ -918,7 +918,7 @@
             "open_issues": 37,
             "owner": "OWASP",
             "repo": "crAPI",
-            "stars": 1650,
+            "stars": 1653,
             "topics": [
               "api",
               "apisecurity",
@@ -944,7 +944,7 @@
             "open_issues": 1,
             "owner": "webpwnized",
             "repo": "mutillidae",
-            "stars": 1535,
+            "stars": 1536,
             "topics": [
               "10",
               "application",
@@ -974,7 +974,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-28T20:14:08Z",
-            "open_issues": 157,
+            "open_issues": 158,
             "owner": "OWASP",
             "repo": "SecurityShepherd",
             "stars": 1472,
@@ -998,7 +998,7 @@
             "open_issues": 5,
             "owner": "erev0s",
             "repo": "VAmPI",
-            "stars": 1358,
+            "stars": 1361,
             "topics": [
               "api",
               "api-rest",
@@ -1065,8 +1065,8 @@
             "id": 206928287,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T11:46:26Z",
-            "open_issues": 105,
+            "last_commit": "2026-11-30T13:18:41Z",
+            "open_issues": 109,
             "owner": "SasanLabs",
             "repo": "VulnerableApp",
             "stars": 485,
@@ -1109,7 +1109,7 @@
             "open_issues": 0,
             "owner": "oliverwiegers",
             "repo": "pentest_lab",
-            "stars": 226,
+            "stars": 227,
             "topics": [
               "bug-bounty",
               "bugbounty",
@@ -1696,7 +1696,7 @@
                 "open_issues": 3,
                 "owner": "OWASP",
                 "repo": "IoTGoat",
-                "stars": 973,
+                "stars": 972,
                 "topics": [
                   "embedded-linux",
                   "firmware",
@@ -1779,7 +1779,7 @@
             "open_issues": 58,
             "owner": "vulhub",
             "repo": "vulhub",
-            "stars": 21540,
+            "stars": 21543,
             "topics": [
               "docker",
               "docker-compose",
@@ -1837,7 +1837,7 @@
             "open_issues": 3,
             "owner": "dolevf",
             "repo": "Damn-Vulnerable-GraphQL-Application",
-            "stars": 1719,
+            "stars": 1720,
             "topics": [
               "damn-vulnerable",
               "damn-vulnerable-web-application",
@@ -1864,10 +1864,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-01T17:05:55Z",
-            "open_issues": 22,
+            "open_issues": 23,
             "owner": "harishsg993010",
             "repo": "damn-vulnerable-MCP-server",
-            "stars": 1384,
+            "stars": 1385,
             "topics": []
           },
           "first_seen": "2026-10-06T11:01:12.849Z"
@@ -2120,7 +2120,7 @@
             "open_issues": 1,
             "owner": "srini0x00",
             "repo": "dvta",
-            "stars": 185,
+            "stars": 186,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -2299,7 +2299,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:23:21.950Z",
+    "last_updated": "2026-11-30T17:07:05.838Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Vulnerable Applications",
@@ -2311,7 +2311,7 @@
       "open_issues": 2,
       "owner": "vavkamil",
       "repo": "awesome-vulnerable-apps",
-      "stars": 1513,
+      "stars": 1514,
       "topics": [
         "awesome",
         "awesome-list",
