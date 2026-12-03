@@ -19,7 +19,7 @@
             "open_issues": 58,
             "owner": "vulhub",
             "repo": "vulhub",
-            "stars": 21549,
+            "stars": 21552,
             "topics": [
               "docker",
               "docker-compose",
@@ -46,7 +46,7 @@
             "open_issues": 75,
             "owner": "rapid7",
             "repo": "metasploitable3",
-            "stars": 5806,
+            "stars": 5809,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -448,7 +448,7 @@
             "open_issues": 13,
             "owner": "payatu",
             "repo": "diva-android",
-            "stars": 1175,
+            "stars": 1177,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -502,7 +502,7 @@
             "open_issues": 1,
             "owner": "oversecured",
             "repo": "ovaa",
-            "stars": 769,
+            "stars": 770,
             "topics": [
               "android-security",
               "appsec",
@@ -803,7 +803,7 @@
             "open_issues": 4,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14605,
+            "stars": 14614,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -839,7 +839,7 @@
             "open_issues": 5,
             "owner": "digininja",
             "repo": "DVWA",
-            "stars": 14116,
+            "stars": 14119,
             "topics": [
               "dvwa",
               "hacking",
@@ -862,13 +862,13 @@
             "description": "WebGoat is a deliberately insecure application",
             "homepage": "https://owasp.org/www-project-webgoat/",
             "id": 31771754,
-            "language": "JavaScript",
+            "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T12:38:27Z",
-            "open_issues": 45,
+            "last_commit": "2026-12-02T13:24:47Z",
+            "open_issues": 43,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9505,
+            "stars": 9508,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -918,7 +918,7 @@
             "open_issues": 37,
             "owner": "OWASP",
             "repo": "crAPI",
-            "stars": 1655,
+            "stars": 1657,
             "topics": [
               "api",
               "apisecurity",
@@ -944,7 +944,7 @@
             "open_issues": 1,
             "owner": "webpwnized",
             "repo": "mutillidae",
-            "stars": 1535,
+            "stars": 1536,
             "topics": [
               "10",
               "application",
@@ -973,8 +973,8 @@
             "id": 14259857,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T13:35:20Z",
-            "open_issues": 156,
+            "last_commit": "2026-12-02T00:54:43Z",
+            "open_issues": 161,
             "owner": "OWASP",
             "repo": "SecurityShepherd",
             "stars": 1472,
@@ -1065,8 +1065,8 @@
             "id": 206928287,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T20:47:01Z",
-            "open_issues": 114,
+            "last_commit": "2026-12-03T01:57:35Z",
+            "open_issues": 116,
             "owner": "SasanLabs",
             "repo": "VulnerableApp",
             "stars": 485,
@@ -1565,7 +1565,7 @@
                 "open_issues": 120,
                 "owner": "OWASP",
                 "repo": "NodeGoat",
-                "stars": 2092,
+                "stars": 2093,
                 "topics": [
                   "docker",
                   "heroku",
@@ -1779,7 +1779,7 @@
             "open_issues": 58,
             "owner": "vulhub",
             "repo": "vulhub",
-            "stars": 21549,
+            "stars": 21552,
             "topics": [
               "docker",
               "docker-compose",
@@ -1867,7 +1867,7 @@
             "open_issues": 23,
             "owner": "harishsg993010",
             "repo": "damn-vulnerable-MCP-server",
-            "stars": 1385,
+            "stars": 1386,
             "topics": []
           },
           "first_seen": "2026-10-06T11:01:12.849Z"
@@ -1909,7 +1909,7 @@
             "open_issues": 0,
             "owner": "theowni",
             "repo": "Damn-Vulnerable-RESTaurant-API-Game",
-            "stars": 947,
+            "stars": 948,
             "topics": []
           },
           "first_seen": "2026-08-28T17:29:14.339Z"
@@ -2299,7 +2299,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:59:37.235Z",
+    "last_updated": "2026-12-03T05:15:17.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Vulnerable Applications",
@@ -2311,7 +2311,7 @@
       "open_issues": 2,
       "owner": "vavkamil",
       "repo": "awesome-vulnerable-apps",
-      "stars": 1515,
+      "stars": 1516,
       "topics": [
         "awesome",
         "awesome-list",
